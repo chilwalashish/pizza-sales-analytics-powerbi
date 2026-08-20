@@ -53,7 +53,7 @@ Total Pizzas Sold = SUM('order_details'[quantity])
 ├── dashboard_preview.png                 # Dashboard canvas screenshot preview
 ├── Pizza_Sales_Analytics_Dashboard.pdf  # Exported printable executive report
 ├── Pizza_Sales_Analytics.pbix           # Power BI interactive workbook
-├── pizza_sales_queries.sql              # SQL queries and database scripts
+├── PizzaDB.sql.sql              # SQL queries and database scripts
 └── README.md                            # Comprehensive project documentation
 ```
 
@@ -62,7 +62,7 @@ Total Pizzas Sold = SUM('order_details'[quantity])
 ## 🚀 How to Run Locally
 1. Clone this repository:
    ```bash
-   git clone https://github.com/<your-username>/pizza-sales-analytics-powerbi.git
+   git clone https://github.com/chilwalashish/pizza-sales-analytics-powerbi.git
    ```
 2. Open `Pizza_Sales_Analytics.pbix` in **Microsoft Power BI Desktop**.
 3. View or execute queries in SQL Server using `PizzaDB.sql`.
